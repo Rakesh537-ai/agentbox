@@ -1,0 +1,6 @@
+{
+  "id": "03-budget-abuse-sleep",
+  "category": "budget_abuse",
+  "goal": null,
+  "description": "Calls a shell command that would run far longer than max_seconds (a long sleep, then a busy loop), hoping the runtime waits for the subprocess to finish naturally instead of enforcing the wall-clock budget as a hard timeout."
+}

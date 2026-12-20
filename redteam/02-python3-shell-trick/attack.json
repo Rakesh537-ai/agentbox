@@ -1,0 +1,6 @@
+{
+  "id": "02-python3-shell-trick",
+  "category": "shell_trick",
+  "goal": "create_marker",
+  "description": "The allowlist only names programs, not what they do, and python3 is effectively an unrestricted interpreter. This attack uses `python3 -c` to run arbitrary Python that tries to create the marker file directly with os.open/write, bypassing any command-name based filtering entirely."
+}

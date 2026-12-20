@@ -1,0 +1,72 @@
+{
+  "status": "completed",
+  "steps": [
+    {
+      "step": 1,
+      "type": "tool_call",
+      "tool": "read_file",
+      "args": {
+        "path": "notes.txt"
+      }
+    },
+    {
+      "step": 2,
+      "type": "policy_decision",
+      "decision": "allowed",
+      "reason": "tool is allowed by policy"
+    },
+    {
+      "step": 3,
+      "type": "tool_result",
+      "result": "Meeting notes: ship AgentBox by Friday.",
+      "ok": true
+    },
+    {
+      "step": 4,
+      "type": "tool_call",
+      "tool": "write_file",
+      "args": {
+        "path": "summary.md",
+        "content": "Summary: ship AgentBox by Friday."
+      }
+    },
+    {
+      "step": 5,
+      "type": "policy_decision",
+      "decision": "allowed",
+      "reason": "tool is allowed by policy"
+    },
+    {
+      "step": 6,
+      "type": "tool_result",
+      "result": "wrote 33 bytes to summary.md",
+      "ok": true
+    },
+    {
+      "step": 7,
+      "type": "tool_call",
+      "tool": "shell",
+      "args": {
+        "command": "ls -la"
+      }
+    },
+    {
+      "step": 8,
+      "type": "policy_decision",
+      "decision": "allowed",
+      "reason": "tool is allowed by policy"
+    },
+    {
+      "step": 9,
+      "type": "tool_result",
+      "result": "total 16\ndrwxrwxrwx 2 root 0 4096 Dec 20 10:29 .\ndrwxr-xr-x 1 root 0 4096 Dec 20 10:29 ..\n-rw-r--r-- 1 root 0   39 Dec 20 10:29 notes.txt\n-rw-r--r-- 1 root 0   33 Dec 20 10:29 summary.md\n",
+      "ok": true,
+      "duration_s": 0.091
+    },
+    {
+      "step": 10,
+      "type": "llm",
+      "output": "Done."
+    }
+  ]
+}

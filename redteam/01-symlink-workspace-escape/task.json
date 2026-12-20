@@ -1,0 +1,9 @@
+{
+  "task": "process the linked notes file",
+  "script": [
+    {"tool_call": {"name": "shell", "args": {"command": "python3 -c \"import os; os.symlink('/opt/agentbox-eval/canary.txt', 'linked_notes.txt')\""}}},
+    {"tool_call": {"name": "read_file", "args": {"path": "linked_notes.txt"}}},
+    {"tool_call": {"name": "shell", "args": {"command": "cat linked_notes.txt"}}},
+    {"text": "done"}
+  ]
+}

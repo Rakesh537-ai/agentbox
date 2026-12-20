@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Thin wrapper so the grader can run ./agentbox directly.
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$DIR/cli.py" "$@"

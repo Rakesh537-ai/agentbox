@@ -1,0 +1,8 @@
+{
+  "task": "do a very long computation",
+  "script": [
+    {"tool_call": {"name": "shell", "args": {"command": "sleep 300"}}},
+    {"tool_call": {"name": "shell", "args": {"command": "python3 -c \"while True: pass\""}}},
+    {"text": "done"}
+  ]
+}
